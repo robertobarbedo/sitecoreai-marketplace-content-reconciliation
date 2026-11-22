@@ -17,6 +17,8 @@ once for shared fields). After a transfer, you pick a target environment,
 review a preview of current versus desired values, and apply only the changes
 you confirm.
 
+![Step 1 of 3 - Pick the items and fields to protect](.screenshots/1%20-%20Step%201%20of%203%20-%20Pick%20the%20items%20and%20fields%20to%20protect.png)
+
 ## Features
 
 - **Base environment** — one environment, chosen on first run, owns the
@@ -104,6 +106,20 @@ over on save by matching tenant IDs.
 
 Apply always uses the last saved catalog, never unsaved edits. Shared-field
 values are written through the `en` language version.
+
+## Screenshots
+
+**1. Step 1 of 3 - Pick the items and fields to protect**
+
+![Step 1 of 3 - Pick the items and fields to protect](.screenshots/1%20-%20Step%201%20of%203%20-%20Pick%20the%20items%20and%20fields%20to%20protect.png)
+
+**2. Step 2 of 3 - Set the right value for each environment**
+
+![Step 2 of 3 - Set the right value for each environment](.screenshots/2%20-%20Step%202%20of%203%20-%20Set%20the%20right%20value%20for%20each%20environment.png)
+
+**3. Step 3 of 3 - After a transfer, preview and restore the values**
+
+![Step 3 of 3 - After a transfer, preview and restore the values](.screenshots/3%20-%20Step%203%20of%203%20-%20After%20a%20transfer%2C%20preview%20and%20restore%20the%20values.png)
 
 ## Requirements
 
